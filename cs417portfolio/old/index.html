@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kyle Li — Game Dev & Graphics Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1>Kyle Li</h1>
+      <p class="subtitle">Game Developer &middot; Graphics & Systems Engineering</p>
+      <p class="bio">
+        Building 2D, 3D, and VR games in Unity (C#, URP, HLSL) alongside custom rendering and parallel systems.
+      </p>
+      <nav class="links">
+        <a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/YOUR_USERNAME" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="mailto:you@example.com">Email</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">Selected Projects</h2>
+
+    <section class="project-grid">
+      <!-- Project 1 -->
+      <article class="card">
+        <div class="media-wrap">
+          <video autoplay loop muted playsinline poster="assets/vr-farm-thumb.jpg">
+            <source src="assets/vr-farm-clip.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="card-body">
+          <div class="card-header">
+            <h3>VR Farming & Boss Combat</h3>
+            <span class="platform">Meta Quest 2</span>
+          </div>
+          <p class="desc">
+            Multi-area VR farming, crafting, and combat game featuring automated crop-dusting planes and a multi-phase boss encounter with expanding shockwave rings and poise mechanics.
+          </p>
+          <ul class="highlights">
+            <li>GPU-instanced crop rendering to maintain stable standalone Quest 2 framerates</li>
+            <li>Custom XR Interaction Toolkit mechanics and URP/Shader Graph VFX</li>
+          </ul>
+          <div class="tags">
+            <span>Unity</span><span>C#</span><span>URP</span><span>HLSL</span><span>OpenXR</span>
+          </div>
+          <div class="card-links">
+            <a href="#" target="_blank">Source Code</a>
+            <a href="#" target="_blank">Devlog / Breakdown</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="card">
+        <div class="media-wrap">
+          <video autoplay loop muted playsinline poster="assets/laser-maze-thumb.jpg">
+            <source src="assets/laser-maze-clip.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="card-body">
+          <div class="card-header">
+            <h3>Reflective Laser Maze</h3>
+            <span class="platform">2D / WebGL</span>
+          </div>
+          <p class="desc">
+            UI-driven 2D optics puzzle game with mirrors, beam splitters, color-filtering prisms, runes, and dark crystals.
+          </p>
+          <ul class="highlights">
+            <li>Real-time multi-bounce ray calculation with color-channel filtering</li>
+            <li>Procedural level generation for guaranteed-solvable puzzle layouts</li>
+          </ul>
+          <div class="tags">
+            <span>Unity</span><span>C#</span><span>Procedural Gen</span><span>2D UI</span>
+          </div>
+          <div class="card-links">
+            <a href="#" target="_blank">Play in Browser</a>
+            <a href="#" target="_blank">Source Code</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="card">
+        <div class="media-wrap">
+          <video autoplay loop muted playsinline poster="assets/herworld-thumb.jpg">
+            <source src="assets/herworld-clip.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="card-body">
+          <div class="card-header">
+            <h3>HerWorld</h3>
+            <span class="platform">Unity + Web</span>
+          </div>
+          <p class="desc">
+            Educational spatial-reasoning circuit-builder game paired with a real-time teacher analytics dashboard for classroom sessions.
+          </p>
+          <ul class="highlights">
+            <li>Anonymous PIN-based student sessions with move-count and timing telemetry</li>
+            <li>Full-stack analytics portal built with Next.js and Supabase</li>
+          </ul>
+          <div class="tags">
+            <span>Unity</span><span>C#</span><span>Next.js</span><span>Supabase</span>
+          </div>
+          <div class="card-links">
+            <a href="#" target="_blank">Live Demo</a>
+            <a href="#" target="_blank">Source Code</a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>&copy; 2026 Kyle Li &middot; Built with plain HTML & CSS</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lacuna (OP) — Kyle Li</title>
+  <link rel="icon" type="image/avif" href="../assets/favicon.avif" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <nav class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="back-link">&larr; Back to Portfolio</a>
+      <span class="project-badge" style="margin: 0;">03 &middot; Open Project</span>
+    </div>
+  </nav>
+
+  <main class="article-wrap deep-dive">
+    <header class="project-header">
+      <h1>Lacuna</h1>
+      <p class="project-lead">
+        Fall through a crack in reality, draw arcane symbols in mid-air, and survive a Dark Souls-inspired VR boss before your memories fade into the void.
+      </p>
+
+      <!-- Rubric: GitHub Link + Integrated Build Link -->
+      <div class="action-buttons">
+        <a href="https://zt-wake.itch.io/lacuna" target="_blank" rel="noreferrer" class="btn btn-primary">
+          Play / Download on itch.io &nearr;
+        </a>
+        <a href="https://github.com/kyle-li5/cs417-final" target="_blank" rel="noreferrer" class="btn btn-secondary">
+          View Source on GitHub &nearr;
+        </a>
+      </div>
+    </header>
+
+    <div class="hero-media">
+      <iframe
+        src="https://www.youtube.com/embed/rN126jWuWvk?si=j_Ps2g1qfXMNMjMQ"
+        title="Lacuna Gameplay Trailer"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="meta-panel">
+      <h2>Tags</h2>
+      <div class="steam-tags">
+        <span>Virtual Reality</span>
+        <span>Dark Fantasy</span>
+        <span>Souls-like</span>
+        <span>Magic</span>
+        <span>Roguelite</span>
+        <span>Atmospheric</span>
+        <span>Surreal</span>
+        <span>Psychological</span>
+      </div>
+    </div>
+
+    <section>
+      <h2>About the Game</h2>
+      <p>
+        You fall through a crack in reality into its dark side: a foggy, silent Lovecraftian world where forgotten things and forgotten people go. To escape, you must learn the magic of this place, grow stronger after every defeat, and overcome the boss that rules it—before your memories slip away one by one like the lost souls whose handwriting still lingers on the arena walls.
+      </p>
+      <p>
+        A first-person VR dark-fantasy action game combining 3D gesture-based spellcasting, Dark Souls-inspired multi-phase boss combat, and a roguelite progression loop. Players draw spell symbols in the air, convert boss damage into upgrade points between runs, and fight inside an evolving circular arena whose distortion stages, lighting, and music shift with every phase and attempt.
+      </p>
+    </section>
+
+    <section>
+      <h2>My Work</h2>
+      <p>
+        <strong>Boss AI, State Machine &amp; Combat Systems.</strong> Architected <code>BossController</code> around a 9-flag state machine (patrolling, chasing, retreating, strafing, guarding, Phase 2, enraged, staggered, and stunned) paired with waypoint path-following and NavMesh pathfinding around arena pillars. Tied AI transitions to player distance, boss health and poise thresholds (Phase 2 at 50% HP, melee-only Enraged state at 20% HP), and player affordances—causing the boss to slow down, growl, and strafe evasively whenever it detects the player drawing a spell. Implemented 9 statted combat variables and Euler-integrated dynamics across the boss, destructible projectiles (<code>BossProjectile</code>), and expanding ground shockwaves (<code>ShockwaveRing</code>).
+      </p>
+      <p>
+        <strong>Multimodal Feedback, Shaders &amp; Documentation.</strong> Built clear combat telegraphing across different feedback modalities: 3D spatialized roars and attack cues, targeted particle bursts, chained transition animations (agony, roar, stomp, jump slam, and stagger), cubic ease-out scaling on Phase 2 magic orbs and shockwave rings, and a continuous Phase 2 aura whose particle emission rate dynamically tracks current poise. Applied custom outline vertex shaders to the boss and its projectiles (thickening in Phase 2 and pulsing when enraged), added controller haptics for additional feedback, and added a world-space VR health bar. Wrote four documentation files stored in Github that cover and explain the technical aspects of the boss scripts and prefab setup.
+      </p>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p><a href="#" class="back-link">&uarr; Back to Top</a></p>
+  </footer>
+</body>
+</html>

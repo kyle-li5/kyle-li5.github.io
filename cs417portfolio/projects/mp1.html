@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HULL BREACH (MP1) — Kyle Li</title>
+  <link rel="icon" type="image/avif" href="../assets/favicon.avif" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <nav class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="back-link">&larr; Back to Portfolio</a>
+      <span class="project-badge" style="margin: 0;">01 &middot; MP1</span>
+    </div>
+  </nav>
+
+  <main class="article-wrap deep-dive">
+    <header class="project-header">
+      <h1>HULL BREACH</h1>
+      <p class="project-lead">
+        A multi-room VR sci-fi escape sequence where you repair a damaged spacecraft and launch to escape.
+      </p>
+
+      <div class="action-buttons">
+        <a href="https://kyle-li.itch.io/hull-breach" target="_blank" rel="noreferrer" class="btn btn-primary">
+          Play / Download on itch.io &nearr;
+        </a>
+        <a href="https://github.com/kyle-li5/cs417-mp1/tree/mp1b-integration-2" target="_blank" rel="noreferrer" class="btn btn-secondary">
+          View Source on GitHub &nearr;
+        </a>
+      </div>
+    </header>
+
+    <!-- Video Trailer -->
+    <div class="hero-media">
+      <iframe
+        src="https://www.youtube.com/embed/HN29R9kXae0?si=2drz6CNIoFccIr9E"
+        title="HULL BREACH Gameplay Trailer"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="meta-panel">
+      <h2>Tags</h2>
+      <div class="steam-tags">
+        <span>Escape Room</span>
+        <span>Hidden-Object</span>
+        <span>Virtual Reality</span>
+        <span>Sci-Fi</span>
+        <span>Space</span>
+        <span>Physics</span>
+        <span>Puzzle</span>
+      </div>
+    </div>
+
+    <section>
+      <h2>About the Game</h2>
+      <p>
+        Trapped aboard a damaged spaceship drifting through deep space, you must navigate a sequence of sealed compartments—restoring circuits, life-support flora, and auxiliary fuel—before reaching the control room to trigger an emergency escape.
+      </p>
+      <p>
+        A first-person VR escape room and physics-based puzzle game where players find and use keys on locks, decode environmental clues, carry items in a portable VR inventory, and solve a final puzzle that combines every prior room's mechanics to escape.
+      </p>
+    </section>
+
+    <section>
+      <h2>My Work</h2>
+      <p>
+        <strong>Fuel Room &amp; Puzzle Systems.</strong> Designed and built the third escape room around four interconnected, power-themed locks (power cable, ID card scanner with an eased sliding-door reveal, USB port, and fueling station). Implemented an SOS Morse code hologram puzzle supported by environmental hints, screw collectibles, a 4-light exit progress scoreboard, and a toggleable 4-slot VR inventory for carrying keys across rooms.
+      </p>
+      <p>
+        <strong>Shaders &amp; Final Integration.</strong> Authored custom URP shaders for glowing blue key outlines, glowing red lock highlights, yellow translucent collectibles, and angle-dependent invisible writing on the spaceship window. Built the final Control Room combining Justin Kirkland's circuit puzzle, Anshi Mathur's plant mechanic, and my fuel lock into one sequence, unified with a space skybox, shared wall theme, spatial audio cues, and realistic rigidbody mass ratios.
+      </p>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p><a href="#" class="back-link">&uarr; Back to Top</a></p>
+  </footer>
+</body>
+</html>

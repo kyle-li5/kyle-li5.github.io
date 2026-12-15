@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chey Gaufre (MP2) — Kyle Li</title>
+  <link rel="icon" type="image/avif" href="../assets/favicon.avif" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <nav class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="back-link">&larr; Back to Portfolio</a>
+      <span class="project-badge" style="margin: 0;">02 &middot; MP2</span>
+    </div>
+  </nav>
+
+  <main class="article-wrap deep-dive">
+    <header class="project-header">
+      <h1>Chey Gaufre: A Culinary Experience</h1>
+      <p class="project-lead">
+        A goofy, hands-on VR cooking and farming tycoon where you grow a waffle empire out front and an interconnected agricultural (and less than legal) supply chain out back.
+      </p>
+
+      <div class="action-buttons">
+        <a href="https://ryqshaw.itch.io/chey-gaufre-a-culinary-experience" target="_blank" rel="noreferrer" class="btn btn-primary">
+          Play / Download on itch.io &nearr;
+        </a>
+        <a href="https://github.com/Happy-Duck/CS417_MP2" target="_blank" rel="noreferrer" class="btn btn-secondary">
+          View Source on GitHub &nearr;
+        </a>
+      </div>
+    </header>
+
+    <div class="hero-media">
+      <iframe
+        src="https://www.youtube.com/embed/Hkn5jd5y7Ts?si=g8TaQu0UfpOk5_0o"
+        title="Chey Gaufre Gameplay Trailer"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="meta-panel">
+      <h2>Tags</h2>
+      <div class="steam-tags">
+        <span>Virtual Reality</span>
+        <span>Tycoon</span>
+        <span>Cooking</span>
+        <span>Farming Sim</span>
+        <span>Resource Management</span>
+        <span>First-Person</span>
+        <span>3D</span>
+        <span>Comedy</span>
+      </div>
+    </div>
+
+    <section>
+      <h2>About the Game</h2>
+      <p>
+        As the new sole proprietor of Chey Gaufre, a waffle house in our cartoon world, you start as a scrambling line cook building a waffle empire out front while quietly expanding into a Chicken Farm, Crop Farm, Greenhouse, and a sketchy METH (Medicinal Energy Therapeutic Hodgepodge) shed out back.
+      </p>
+      <p>
+        A first-person VR cooking, farming, and tycoon simulation inspired by <em>Job Simulator</em>. Players place stations on a grid, physically cook and serve waffles, cultivate crops and livestock, and unlock higher tiers through mastery thresholds and automation as every building's outputs feed into the rest of the empire.
+      </p>
+    </section>
+
+    <section>
+      <h2>My Work</h2>
+      <p>
+        <strong>Crop Farm Simulation &amp; Tactile Tools.</strong> Designed and built the Crop Farm around a miniature tabletop grid synchronized with a large outdoor field via red/blue validity highlights and a floating stat UI. Implemented Euler-integrated growth, water, and fertilizer stats for corn and wheat, soil-foundation rules where depleted fertilizer destroys the soil layer, and intermittently spawning weeds that drain adjacent cells. Built physical VR tools including a tilt-to-pour particle watering system with collision detection, a scythe for harvesting, and a farming hoe for clearing weeds.
+      </p>
+      <p>
+        <strong>Crafting, Error Tolerance &amp; Team Integration.</strong> Implemented a physical crafting workbench, a threshold-locked store table that has seeds and automation tools for sale, and error-catch popups to handle false affordances. Connected resources and prefabs from different team members to my code, turning teammates' chicken poop, burnt waffles, and leftovers into fertilizer, crafting chicken feed for the Chicken Farm, and integrating automated sprinklers.
+      </p>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p><a href="#" class="back-link">&uarr; Back to Top</a></p>
+  </footer>
+</body>
+</html>
